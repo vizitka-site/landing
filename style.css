@@ -126,3 +126,19 @@ body {
     grid-template-columns: 1fr;
   }
 }
+.contacts__phone a {
+  color: #93c5fd;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contacts__phone a:hover {
+  color: #dbeafe;
+}
+
+#contacts {
+  max-width: 560px;
+  margin: 24px auto 0;
+  padding: 20px 24px;
+  border-radius: 16px;
+}
